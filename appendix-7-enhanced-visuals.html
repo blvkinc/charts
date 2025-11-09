@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appendix G: Enhanced Visual Analytics</title>
+    <link rel="stylesheet" href="appendix-styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Appendix G: Enhanced Visual Analytics</h1>
+        
+        <h2>G.1 Supply Chain Risk Tiering Framework</h2>
+        <p><strong>Context:</strong> 7 high-risk suppliers identified during due diligence (5 Green Peak, 2 EcoWave) requiring tiered assessment approach per NIS2 Directive Article 21.</p>
+        
+        <div class="architecture-diagram">
+            <h3 style="text-align: center; margin-bottom: 30px;">Tiered Vendor Risk Pyramid</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 20px; align-items: center;">
+                <!-- Tier 1 - Critical -->
+                <div style="width: 300px; background: #e74c3c; color: white; padding: 30px; text-align: center; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                    <h3 style="margin: 0; color: white;">Tier 1 - SCADA Critical</h3>
+                    <div style="font-size: 3em; font-weight: bold; margin: 15px 0;">2</div>
+                    <p style="margin: 10px 0; font-size: 0.9em;">Suppliers</p>
+                    <hr style="border-color: rgba(255,255,255,0.3); margin: 15px 0;">
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Assessment:</strong> On-site Audit</p>
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Frequency:</strong> Annual</p>
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Requirements:</strong> SOC 2, ISO 27001, Pen Tests</p>
+                </div>
+                
+                <!-- Tier 2 - Significant -->
+                <div style="width: 450px; background: #e67e22; color: white; padding: 25px; text-align: center; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                    <h3 style="margin: 0; color: white;">Tier 2 - Laptops/Cloud</h3>
+                    <div style="font-size: 2.5em; font-weight: bold; margin: 15px 0;">3</div>
+                    <p style="margin: 10px 0; font-size: 0.9em;">Suppliers</p>
+                    <hr style="border-color: rgba(255,255,255,0.3); margin: 15px 0;">
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Assessment:</strong> Questionnaire + Contract Review</p>
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Frequency:</strong> Semi-Annual</p>
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Requirements:</strong> Security Questionnaire, €1M+ Insurance</p>
+                </div>
+                
+                <!-- Tier 3 - Low Risk -->
+                <div style="width: 600px; background: #f39c12; color: white; padding: 20px; text-align: center; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                    <h3 style="margin: 0; color: white;">Tier 3 - Low Risk</h3>
+                    <div style="font-size: 2em; font-weight: bold; margin: 15px 0;">2</div>
+                    <p style="margin: 10px 0; font-size: 0.9em;">Suppliers</p>
+                    <hr style="border-color: rgba(255,255,255,0.3); margin: 15px 0;">
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Assessment:</strong> Self-Attestation</p>
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Frequency:</strong> Biennial</p>
+                    <p style="font-size: 0.85em; margin: 5px 0;"><strong>Requirements:</strong> NDA, Basic Security Attestation</p>
+                </div>
+            </div>
+        </div>
+
+        <table style="margin-top: 30px;">
+            <thead>
+                <tr>
+                    <th>Tier</th>
+                    <th>Suppliers</th>
+                    <th>Assessment Type</th>
+                    <th>Frequency</th>
+                    <th>Key Requirements</th>
+                    <th>NIS2 Alignment</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background: #ffebee;">
+                    <td><strong>Tier 1 (SCADA Critical)</strong></td>
+                    <td>2</td>
+                    <td>On-site Audit</td>
+                    <td>Annual</td>
+                    <td>SOC 2 Type II, ISO 27001, Penetration Tests, €5M+ Insurance</td>
+                    <td>Article 21 - Critical Suppliers</td>
+                </tr>
+                <tr style="background: #fff3e0;">
+                    <td><strong>Tier 2 (Laptops/Cloud)</strong></td>
+                    <td>3</td>
+                    <td>Questionnaire + Contract Review</td>
+                    <td>Semi-Annual</td>
+                    <td>Security Questionnaire (50Q), €1M+ Insurance, Incident Response Plan</td>
+                    <td>Article 21 - Supply Chain Security</td>
+                </tr>
+                <tr style="background: #fff9c4;">
+                    <td><strong>Tier 3 (Low Risk)</strong></td>
+                    <td>2</td>
+                    <td>Self-Attestation</td>
+                    <td>Biennial</td>
+                    <td>NDA, Basic Security Attestation</td>
+                    <td>Standard Due Diligence</td>
+                </tr>
+            </tbody>
+        </table>
+
+
+        <h2>G.2 Phishing Simulation Trend Analysis</h2>
+        <p><strong>Context:</strong> Cultural integration challenge - Green Peak baseline 40% click rate vs EcoWave 15%. Target: <15% within 12 months through training and awareness.</p>
+        
+        <div class="architecture-diagram">
+            <h3 style="text-align: center; margin-bottom: 30px;">12-Month Phishing Click Rate Reduction (86% Improvement)</h3>
+            
+            <div style="position: relative; height: 400px; background: #f8f9fa; padding: 40px; border-radius: 10px;">
+                <!-- Y-axis labels -->
+                <div style="position: absolute; left: 10px; top: 40px; bottom: 60px; display: flex; flex-direction: column; justify-content: space-between; font-size: 0.85em; color: #7f8c8d;">
+                    <div>50%</div>
+                    <div>40%</div>
+                    <div>30%</div>
+                    <div>20%</div>
+                    <div>10%</div>
+                    <div>0%</div>
+                </div>
+                
+                <!-- Chart area -->
+                <div style="margin-left: 50px; margin-right: 20px; height: 100%; position: relative;">
+                    <!-- Grid lines -->
+                    <div style="position: absolute; width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+                        <div style="border-top: 1px dashed #ddd;"></div>
+                        <div style="border-top: 1px dashed #ddd;"></div>
+                        <div style="border-top: 1px dashed #ddd;"></div>
+                        <div style="border-top: 1px dashed #ddd;"></div>
+                        <div style="border-top: 1px dashed #ddd;"></div>
+                        <div style="border-top: 2px solid #34495e;"></div>
+                    </div>
+                    
+                    <!-- Data lines -->
+                    <svg style="position: absolute; width: 100%; height: 100%;" viewBox="0 0 500 300">
+                        <!-- Green Peak line (red) -->
+                        <polyline points="0,60 100,75 200,125 300,164 400,176 500,184" 
+                                  fill="none" stroke="#e74c3c" stroke-width="3" />
+                        <circle cx="0" cy="60" r="5" fill="#e74c3c" />
+                        <circle cx="100" cy="75" r="5" fill="#e74c3c" />
+                        <circle cx="200" cy="125" r="5" fill="#e74c3c" />
+                        <circle cx="300" cy="164" r="5" fill="#e74c3c" />
+                        <circle cx="400" cy="176" r="5" fill="#e74c3c" />
+                        <circle cx="500" cy="184" r="5" fill="#e74c3c" />
+                        
+                        <!-- EcoWave line (green) -->
+                        <polyline points="0,175 100,178 200,181 300,184 400,187 500,190" 
+                                  fill="none" stroke="#27ae60" stroke-width="3" />
+                        <circle cx="0" cy="175" r="5" fill="#27ae60" />
+                        <circle cx="100" cy="178" r="5" fill="#27ae60" />
+                        <circle cx="200" cy="181" r="5" fill="#27ae60" />
+                        <circle cx="300" cy="184" r="5" fill="#27ae60" />
+                        <circle cx="400" cy="187" r="5" fill="#27ae60" />
+                        <circle cx="500" cy="190" r="5" fill="#27ae60" />
+                        
+                        <!-- Target line (blue dashed) -->
+                        <line x1="0" y1="175" x2="500" y2="175" stroke="#3498db" stroke-width="2" stroke-dasharray="10,5" />
+                    </svg>
+                    
+                    <!-- X-axis labels -->
+                    <div style="position: absolute; bottom: -30px; width: 100%; display: flex; justify-content: space-between; font-size: 0.85em; color: #7f8c8d;">
+                        <div>Month 0</div>
+                        <div>Month 3</div>
+                        <div>Month 6</div>
+                        <div>Month 9</div>
+                        <div>Month 12</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <table style="margin-top: 30px;">
+            <thead>
+                <tr>
+                    <th>Month</th>
+                    <th>Baseline Green Peak (%)</th>
+                    <th>EcoWave (%)</th>
+                    <th>Merged Target (%)</th>
+                    <th>Training Interventions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Month 0 (Baseline)</td>
+                    <td style="background: #ffebee;">40%</td>
+                    <td style="background: #d4edda;">15%</td>
+                    <td>40%</td>
+                    <td>Initial assessment, baseline measurement</td>
+                </tr>
+                <tr>
+                    <td>Month 3</td>
+                    <td style="background: #fff3e0;">35%</td>
+                    <td style="background: #d4edda;">14%</td>
+                    <td>30%</td>
+                    <td>Mandatory security awareness training, email filtering deployment</td>
+                </tr>
+                <tr>
+                    <td>Month 6</td>
+                    <td style="background: #fff9c4;">25%</td>
+                    <td style="background: #d4edda;">13%</td>
+                    <td>20%</td>
+                    <td>Monthly phishing simulations, targeted remediation</td>
+                </tr>
+                <tr>
+                    <td>Month 9</td>
+                    <td style="background: #d4edda;">18%</td>
+                    <td style="background: #d4edda;">12%</td>
+                    <td>15%</td>
+                    <td>Advanced threat awareness, role-based training</td>
+                </tr>
+                <tr>
+                    <td>Month 12 (Target)</td>
+                    <td style="background: #d4edda;">12%</td>
+                    <td style="background: #d4edda;">11%</td>
+                    <td style="background: #d4edda;">10%</td>
+                    <td>Continuous improvement, cultural integration complete</td>
+                </tr>
+                <tr style="font-weight: bold; background: #e3f2fd;">
+                    <td><strong>Improvement</strong></td>
+                    <td><strong>-70% (28 points)</strong></td>
+                    <td><strong>-27% (4 points)</strong></td>
+                    <td><strong>-75% (30 points)</strong></td>
+                    <td><strong>86% reduction in merged entity risk</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="margin-top: 30px; padding: 20px; background: #e3f2fd; border-radius: 10px; border-left: 5px solid #2196f3;">
+            <strong>Key Success Factors:</strong>
+            <ul>
+                <li>€1.2M investment in training & awareness (32% of total budget)</li>
+                <li>Monthly phishing simulations with immediate feedback</li>
+                <li>Gamification and incentives for low-click departments</li>
+                <li>Executive sponsorship and cultural change management</li>
+                <li>Integration with MFA deployment (reduces impact of credential compromise)</li>
+            </ul>
+        </div>
+
+        <h2>G.3 Regulatory Compliance Roadmap</h2>
+        <p><strong>Context:</strong> Multi-jurisdictional complexity - France (NIS2, GDPR), Northern Ireland (UK NIS, GDPR). Management liability under NIS2 Article 20 requires Board-level oversight.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Regulation</th>
+                    <th>Jurisdiction</th>
+                    <th>Milestone</th>
+                    <th>Deadline</th>
+                    <th>Owner</th>
+                    <th>Status</th>
+                    <th>Penalty for Non-Compliance</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background: #fff3cd;">
+                    <td><strong>NIS2 Directive</strong></td>
+                    <td>France (EcoWave)</td>
+                    <td>Risk Assessment & Incident Reporting Process</td>
+                    <td>March 2026</td>
+                    <td>CISO</td>
+                    <td>⚠️ In Progress</td>
+                    <td>Up to €10M or 2% global revenue + Management liability</td>
+                </tr>
+                <tr style="background: #fff9c4;">
+                    <td><strong>NIS2 Directive</strong></td>
+                    <td>France</td>
+                    <td>24-Hour Incident Notification Capability</td>
+                    <td>June 2026</td>
+                    <td>SOC Lead</td>
+                    <td>📅 Planned</td>
+                    <td>Administrative sanctions + Reputational damage</td>
+                </tr>
+                <tr style="background: #fff9c4;">
+                    <td><strong>GDPR</strong></td>
+                    <td>EU-wide</td>
+                    <td>Data Mapping & DPIA for Merged Entity</td>
+                    <td>April 2026</td>
+                    <td>DPO</td>
+                    <td>📅 Planned</td>
+                    <td>Up to €20M or 4% global revenue</td>
+                </tr>
+                <tr style="background: #fff9c4;">
+                    <td><strong>UK NIS Regulations</strong></td>
+                    <td>N. Ireland (Green Peak)</td>
+                    <td>Supply Chain Security Reporting</td>
+                    <td>September 2026</td>
+                    <td>Procurement</td>
+                    <td>📅 Planned</td>
+                    <td>Enforcement action by UK authorities</td>
+                </tr>
+                <tr style="background: #d4edda;">
+                    <td><strong>ISO 27001:2022</strong></td>
+                    <td>Unified Entity</td>
+                    <td>Certification Audit</td>
+                    <td>November 2026</td>
+                    <td>CISO</td>
+                    <td>✅ On Track</td>
+                    <td>N/A (Voluntary standard)</td>
+                </tr>
+                <tr style="background: #fff9c4;">
+                    <td><strong>IEC 62443</strong></td>
+                    <td>OT Systems</td>
+                    <td>Security Level 3 (SL-3) Certification</td>
+                    <td>December 2026</td>
+                    <td>OT Manager</td>
+                    <td>📅 Planned</td>
+                    <td>N/A (Industry best practice)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="margin-top: 30px; padding: 20px; background: #ffebee; border-radius: 10px; border-left: 5px solid #e74c3c;">
+            <strong>⚠️ Critical Compliance Risks:</strong>
+            <ul>
+                <li><strong>Management Liability:</strong> NIS2 Article 20 holds senior management personally accountable for cybersecurity failures</li>
+                <li><strong>72-Hour GDPR Notification:</strong> Personal data breaches must be reported within 72 hours to supervisory authorities</li>
+                <li><strong>24-Hour NIS2 Notification:</strong> Significant incidents affecting essential services require early warning within 24 hours</li>
+                <li><strong>Cross-Border Complexity:</strong> Different regulators (CNIL in France, ICO in UK) with potentially conflicting requirements</li>
+                <li><strong>Supply Chain Obligations:</strong> NIS2 Article 21 requires security measures for direct suppliers and service providers</li>
+            </ul>
+        </div>
+
+        <h2>G.4 Security Maturity Progression Timeline</h2>
+        <p><strong>Context:</strong> NIST CSF maturity progression from baseline (EcoWave 3.5/5, Green Peak 1.5/5) to target state (4.0/5) over 12 months.</p>
+        
+        <div class="timeline">
+            <div style="display: grid; grid-template-columns: 200px 1fr; margin-bottom: 10px;">
+                <div></div>
+                <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; text-align: center; font-weight: bold; font-size: 0.85em;">
+                    <div>Tier 1<br>Initial</div>
+                    <div>Tier 2<br>Managed</div>
+                    <div>Tier 3<br>Defined</div>
+                    <div>Tier 4<br>Adaptive</div>
+                    <div>Tier 5<br>Optimizing</div>
+                </div>
+            </div>
+            
+            <div class="timeline-row">
+                <div class="timeline-label">Identify</div>
+                <div class="timeline-bar-container" style="grid-template-columns: repeat(5, 1fr);">
+                    <div style="background: #e74c3c; height: 40px; grid-column: 1 / 3; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">Green Peak: 2.0</div>
+                    <div style="background: #27ae60; height: 40px; grid-column: 3 / 5; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">EcoWave: 4.0 → Target: 4.5</div>
+                </div>
+            </div>
+            
+            <div class="timeline-row">
+                <div class="timeline-label">Protect</div>
+                <div class="timeline-bar-container" style="grid-template-columns: repeat(5, 1fr);">
+                    <div style="background: #e74c3c; height: 40px; grid-column: 1 / 2; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">GP: 1.5</div>
+                    <div style="background: #27ae60; height: 40px; grid-column: 2 / 5; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">EcoWave: 3.5 → Target: 4.0</div>
+                </div>
+            </div>
+            
+            <div class="timeline-row">
+                <div class="timeline-label">Detect</div>
+                <div class="timeline-bar-container" style="grid-template-columns: repeat(5, 1fr);">
+                    <div style="background: #e74c3c; height: 40px; grid-column: 1 / 2; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">GP: 1.0</div>
+                    <div style="background: #27ae60; height: 40px; grid-column: 2 / 5; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">EcoWave: 4.0 → Target: 4.5</div>
+                </div>
+            </div>
+            
+            <div class="timeline-row">
+                <div class="timeline-label">Respond</div>
+                <div class="timeline-bar-container" style="grid-template-columns: repeat(5, 1fr);">
+                    <div style="background: #e74c3c; height: 40px; grid-column: 1 / 3; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">Green Peak: 2.0</div>
+                    <div style="background: #27ae60; height: 40px; grid-column: 3 / 5; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">EcoWave: 3.0 → Target: 4.0</div>
+                </div>
+            </div>
+            
+            <div class="timeline-row">
+                <div class="timeline-label">Recover</div>
+                <div class="timeline-bar-container" style="grid-template-columns: repeat(5, 1fr);">
+                    <div style="background: #e74c3c; height: 40px; grid-column: 1 / 2; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">GP: 1.5</div>
+                    <div style="background: #27ae60; height: 40px; grid-column: 2 / 5; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; border-radius: 5px;">EcoWave: 3.5 → Target: 4.0</div>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 20px; background: #d4edda; border-radius: 10px; border-left: 5px solid #27ae60;">
+            <strong>✅ Maturity Progression Strategy:</strong>
+            <ul>
+                <li><strong>133% Gap Closure:</strong> Green Peak (1.5/5) to unified target (4.0/5) represents 167% improvement</li>
+                <li><strong>Phased Approach:</strong> Stabilization → Integration → Optimization aligns with NIST CSF tiers</li>
+                <li><strong>Quick Wins:</strong> MFA, patching, training move Green Peak from Tier 1 to Tier 2 in Phase 1</li>
+                <li><strong>Sustainable Improvement:</strong> Target Tier 4 (Adaptive) enables continuous risk-informed decision making</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

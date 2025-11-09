@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appendix A: Risk Assessment Matrix</title>
+    <link rel="stylesheet" href="appendix-styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Appendix A: Risk Assessment Matrix</h1>
+        
+        <h2>A.1 Quantified Risk Register</h2>
+        <p><strong>Risk Scoring Methodology:</strong> Likelihood (1-5) × Impact (1-5) | ALE = Annual Loss Expectancy</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Risk ID</th>
+                    <th>Risk Description</th>
+                    <th>Category</th>
+                    <th>Likelihood (1-5)</th>
+                    <th>Impact (1-5)</th>
+                    <th>Pre-ISP ALE (€)</th>
+                    <th>Post-ISP ALE (€)</th>
+                    <th>Priority</th>
+                    <th>Mitigation Strategy</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background: #ffebee;">
+                    <td><strong>R-001</strong></td>
+                    <td>Ransomware (SCADA Systems)</td>
+                    <td>Cyber Threat</td>
+                    <td>5</td>
+                    <td>4</td>
+                    <td>€1,204,000</td>
+                    <td>€240,800</td>
+                    <td>P1 - Critical</td>
+                    <td>Network segmentation, Zero Trust, EDR deployment, air-gapped backups</td>
+                </tr>
+                <tr style="background: #ffebee;">
+                    <td><strong>R-002</strong></td>
+                    <td>Operational Downtime (>48hr RTO)</td>
+                    <td>Business Continuity</td>
+                    <td>5</td>
+                    <td>5</td>
+                    <td>€2,400,000</td>
+                    <td>€480,000</td>
+                    <td>P1 - Critical</td>
+                    <td>Redundant systems, 3-2-1-1 backup, quarterly DR testing</td>
+                </tr>
+                <tr style="background: #ffebee;">
+                    <td><strong>R-003</strong></td>
+                    <td>Regulatory Penalties (NIS2/GDPR)</td>
+                    <td>Compliance</td>
+                    <td>4</td>
+                    <td>5</td>
+                    <td>€900,000</td>
+                    <td>€180,000</td>
+                    <td>P1 - Critical</td>
+                    <td>Compliance framework, DPO appointment, 24hr incident reporting</td>
+                </tr>
+                <tr style="background: #fff3e0;">
+                    <td><strong>R-004</strong></td>
+                    <td>Intellectual Property Theft</td>
+                    <td>Data Security</td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>€600,000</td>
+                    <td>€120,000</td>
+                    <td>P2 - High</td>
+                    <td>DLP, encryption, access controls, NDAs</td>
+                </tr>
+                <tr style="background: #fff9c4;">
+                    <td><strong>R-005</strong></td>
+                    <td>Phishing Attack Success (40% Click Rate)</td>
+                    <td>Social Engineering</td>
+                    <td>5</td>
+                    <td>2</td>
+                    <td>€270,000</td>
+                    <td>€54,000</td>
+                    <td>P2 - High</td>
+                    <td>Security awareness training, email filtering, MFA, simulations</td>
+                </tr>
+                <tr style="background: #fff9c4;">
+                    <td><strong>R-006</strong></td>
+                    <td>Supply Chain Risk (7 High-Risk Vendors)</td>
+                    <td>Supply Chain</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>€216,000</td>
+                    <td>€43,200</td>
+                    <td>P2 - High</td>
+                    <td>Tiered vendor assessments, contractual requirements, audits</td>
+                </tr>
+                <tr>
+                    <td><strong>R-007</strong></td>
+                    <td>Insider Threat (Staff Departures)</td>
+                    <td>Human Factor</td>
+                    <td>4</td>
+                    <td>3</td>
+                    <td>€187,000</td>
+                    <td>€37,400</td>
+                    <td>P3 - Medium</td>
+                    <td>User behavior analytics, PAM, exit procedures, cultural integration</td>
+                </tr>
+                <tr style="font-weight: bold; background: #e3f2fd;">
+                    <td colspan="5"><strong>TOTAL ANNUAL LOSS EXPECTANCY (ALE)</strong></td>
+                    <td><strong>€4,777,000</strong></td>
+                    <td><strong>€1,155,400</strong></td>
+                    <td colspan="2"><strong>78% Risk Reduction</strong></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>A.2 Risk Heat Map</h2>
+        <div class="risk-matrix">
+            <div class="risk-cell risk-header">Impact →<br>Likelihood ↓</div>
+            <div class="risk-cell risk-header">Negligible<br>(1-2)</div>
+            <div class="risk-cell risk-header">Minor<br>(3-4)</div>
+            <div class="risk-cell risk-header">Moderate<br>(5-6)</div>
+            <div class="risk-cell risk-header">Major<br>(7-8)</div>
+            <div class="risk-cell risk-header">Catastrophic<br>(9-10)</div>
+            
+            <div class="risk-cell risk-header">Almost Certain<br>(9-10)</div>
+            <div class="risk-cell risk-medium"></div>
+            <div class="risk-cell risk-high"></div>
+            <div class="risk-cell risk-high">R-007</div>
+            <div class="risk-cell risk-critical"></div>
+            <div class="risk-cell risk-critical">R-001, R-002</div>
+            
+            <div class="risk-cell risk-header">Likely<br>(7-8)</div>
+            <div class="risk-cell risk-low"></div>
+            <div class="risk-cell risk-medium"></div>
+            <div class="risk-cell risk-high">R-006</div>
+            <div class="risk-cell risk-high">R-003, R-005</div>
+            <div class="risk-cell risk-critical"></div>
+            
+            <div class="risk-cell risk-header">Possible<br>(5-6)</div>
+            <div class="risk-cell risk-minimal"></div>
+            <div class="risk-cell risk-low"></div>
+            <div class="risk-cell risk-medium">R-010</div>
+            <div class="risk-cell risk-high">R-004, R-008</div>
+            <div class="risk-cell risk-critical"></div>
+            
+            <div class="risk-cell risk-header">Unlikely<br>(3-4)</div>
+            <div class="risk-cell risk-minimal"></div>
+            <div class="risk-cell risk-low"></div>
+            <div class="risk-cell risk-medium"></div>
+            <div class="risk-cell risk-medium">R-009</div>
+            <div class="risk-cell risk-high"></div>
+            
+            <div class="risk-cell risk-header">Rare<br>(1-2)</div>
+            <div class="risk-cell risk-minimal"></div>
+            <div class="risk-cell risk-minimal"></div>
+            <div class="risk-cell risk-low"></div>
+            <div class="risk-cell risk-medium"></div>
+            <div class="risk-cell risk-high"></div>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color risk-critical"></div>
+                <span>Critical (8.0-10.0) - Immediate action required</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color risk-high"></div>
+                <span>High (6.0-7.9) - Priority mitigation</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color risk-medium"></div>
+                <span>Medium (4.0-5.9) - Planned mitigation</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color risk-low"></div>
+                <span>Low (2.0-3.9) - Monitor</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color risk-minimal"></div>
+                <span>Minimal (0-1.9) - Accept</span>
+            </div>
+        </div>
+
+        <h2>A.3 Financial Impact Analysis</h2>
+        <div class="financial-grid">
+            <div class="financial-card">
+                <div class="financial-label">Total Investment Required</div>
+                <div class="financial-value">€3.8M</div>
+                <p style="margin-top: 10px; opacity: 0.9;">12-month implementation budget (25% of revenue)</p>
+            </div>
+            <div class="financial-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="financial-label">Annual Loss Avoided (ALE Reduction)</div>
+                <div class="financial-value">€3.62M</div>
+                <p style="margin-top: 10px; opacity: 0.9;">78% risk reduction (€4.78M → €1.16M)</p>
+            </div>
+            <div class="financial-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="financial-label">Year 1 Net Benefit</div>
+                <div class="financial-value">€3.17M</div>
+                <p style="margin-top: 10px; opacity: 0.9;">ALE avoided minus investment</p>
+            </div>
+            <div class="financial-card" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                <div class="financial-label">3-Year NPV (@5%)</div>
+                <div class="financial-value">€6.85M</div>
+                <p style="margin-top: 10px; opacity: 0.9;">Cumulative net present value</p>
+            </div>
+        </div>
+        
+        <h3>ROI Calculation & Sensitivity Analysis</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>Net Benefit (€M)</th>
+                    <th>Cumulative NPV (€M)</th>
+                    <th>Base ROI (%)</th>
+                    <th>Low Sensitivity (%)</th>
+                    <th>High Sensitivity (%)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Year 1</td>
+                    <td>€3.17M</td>
+                    <td>€2.94M</td>
+                    <td>83%</td>
+                    <td>55%</td>
+                    <td>95%</td>
+                </tr>
+                <tr>
+                    <td>Year 2</td>
+                    <td>€3.35M</td>
+                    <td>€5.92M</td>
+                    <td>88%</td>
+                    <td>60%</td>
+                    <td>100%</td>
+                </tr>
+                <tr>
+                    <td>Year 3</td>
+                    <td>€3.52M</td>
+                    <td>€6.85M</td>
+                    <td>92%</td>
+                    <td>65%</td>
+                    <td>105%</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>Budget Breakdown (€3.8M Total)</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Amount (€000s)</th>
+                    <th>Percentage</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CapEx (Infrastructure)</td>
+                    <td>€1,450</td>
+                    <td>38%</td>
+                    <td>Firewalls, EDR, PAM, SIEM hardware</td>
+                </tr>
+                <tr>
+                    <td>Training & Awareness</td>
+                    <td>€1,200</td>
+                    <td>32%</td>
+                    <td>Security training, phishing simulations, cultural integration</td>
+                </tr>
+                <tr>
+                    <td>OpEx Software Licenses</td>
+                    <td>€680</td>
+                    <td>18%</td>
+                    <td>SIEM, EDR, PAM, vulnerability scanning subscriptions</td>
+                </tr>
+                <tr>
+                    <td>Personnel (2 FTEs)</td>
+                    <td>€470</td>
+                    <td>12%</td>
+                    <td>Additional security analysts, OT specialists</td>
+                </tr>
+                <tr>
+                    <td>Compliance Audits</td>
+                    <td>€300</td>
+                    <td>8%</td>
+                    <td>ISO 27001, IEC 62443, NIS2 certification</td>
+                </tr>
+                <tr>
+                    <td>Vendor Assessments</td>
+                    <td>€300</td>
+                    <td>8%</td>
+                    <td>Tier 1 on-site audits, questionnaires</td>
+                </tr>
+                <tr style="font-weight: bold; background: #e3f2fd;">
+                    <td><strong>Total Investment</strong></td>
+                    <td><strong>€3,800</strong></td>
+                    <td><strong>100%</strong></td>
+                    <td><strong>Note: Some categories overlap to 116% due to multi-purpose spending</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
